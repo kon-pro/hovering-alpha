@@ -56,6 +56,7 @@ space:強制ゲームオーバー
 space:ホーム画面に戻る
 
 ---
+
 ☆以下のサイトでは、Hovering St. ver.alphaについて詳しく解説しています。操作方法や制作背景については、こちらをご覧ください。↓
 
 ProtoPedia
@@ -63,6 +64,7 @@ https://protopedia.net/prototype/private/231b9013-89f6-48d1-9350-e91b55d1110b
 
 YouTube
 https://youtu.be/sOWY-o4sADk
+
 ---
 
 制作/著作：こんぷろ
